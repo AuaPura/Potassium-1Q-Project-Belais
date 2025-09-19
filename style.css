@@ -1,0 +1,222 @@
+
+h1{
+    text-decoration: none;
+    color: rgb(255, 0, 0); 
+}
+
+a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+.header {
+   background-blend-mode: soft-light;
+    background-color: rgb(255, 255, 255);
+    padding: 25px;
+    display: flex;
+}
+
+
+
+.header img {
+  width: 128px;
+  height: 128px;
+
+}
+.content {
+    text-align: center;
+    font-size: larger;
+    
+}
+.subcontent {
+     font-size: larger;
+    position: relative;
+    left: 7pc
+   
+}
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    gap: 15px;
+
+}
+.hader {
+    background-color: rgb(255, 255, 255);
+    padding: 25px;
+    display: flex;
+
+}
+.hader img {
+  width: 128px;
+  height: 128px;
+
+}
+.nevbar {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    gap: 15px;
+}
+.heder {
+    background-color: rgb(255, 255, 255);
+    padding: 25px;
+    display: flex;
+
+}
+.heder img {
+  width: 128px;
+  height: 128px;
+
+}
+.novbar {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    gap: 15px;
+}
+.contant h1{
+    text-align: center;
+}
+.subcontant h1{ 
+text-align: center;
+}
+.content img {
+    float: left;
+    position: relative;
+   right: 3px;
+    bottom: -10px;
+    width: 25pc;
+}
+.content p {
+    position: relative;
+     right: -390px;
+    bottom: 170px;
+    width: 25pc;
+    height: auto;
+    display: flex;
+    text-align: center;
+}
+.content h1 {
+     position: relative;
+     right: -10px;
+    bottom: 0px;
+    width: 25pc;
+    height: auto;
+    display: flex;
+    text-align: center;
+}
+.pics img{
+    float: right;
+    margin-right: 10px;
+    margin-top: 10px;
+    position: relative;
+   right: 0px;
+    bottom: 10px;
+    width: 25pc;
+    
+}
+.pics p {
+     position: relative;
+   right: 350px;
+    bottom: -150px;
+    width: 25pc;
+    display: flex;
+    text-align: center;
+    height: 5px;
+   
+   
+}
+.pics h1 {
+    position: relative;
+     right: 350px;
+    bottom: -180px;
+    width: 25pc;
+    height: auto;
+    display: flex;
+    text-align: center;
+
+}
+.piture img {
+    float: right;
+    margin-right: 10px;
+    margin-top: 10px;
+    position: relative;
+   right: -410px;
+    bottom: -210px;
+    width: 25pc;
+    height: auto;
+
+
+}
+.piture p{
+    position: relative;
+     right: -15px;
+    bottom: -430px;
+    width: 25pc;
+    height: auto;
+    display: flex;
+    text-align: center;
+
+}
+.piture h1 {
+    position: relative;
+     right: -25px;
+    bottom: -450px;
+    width: 25pc;
+    height: auto;
+    display: flex;
+    text-align: center;
+}
+.another img {
+    float: left;
+    margin-right: 10px;
+    margin-top: 10px;
+    position: relative;
+   right: -20px;
+    bottom: -10px;
+    width: 25pc;
+    
+
+}
+.another p {
+    position: relative;
+     right: -750px;
+    bottom: 240px;
+    width: 25pc;
+    height: auto;
+    display: flex;
+    text-align: center;
+
+
+}
+.another h1{
+     position: relative;
+     right: -870px;
+    bottom: 211px;
+    width: 25pc;
+    height: auto;
+    display: flex;
+    text-align: center;
+
+}
+.ugh {
+    display: flex;
+    border: 3px;
+    border-style: solid;
+    text-align: left;
+    
+}
+.last p{
+     position: relative;
+     right: -750px;
+    bottom:320px;
+     display: flex;
+    text-align: center;
+    border-style: solid;
+}
+.cantent h1{
+    text-align: center;
+}
